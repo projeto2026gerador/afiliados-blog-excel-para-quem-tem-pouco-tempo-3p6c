@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Excel para Quem Tem Pouco Tempo vale a pena na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Excel para Quem Tem Pouco Tempo vale a pena na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-excel-para-quem-tem-pouco-tempo-vale-a-pena-na-pratica-.jpg"
+heroImage: "https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel para quem tem pouco tempo"
   - "microsoft office premium"

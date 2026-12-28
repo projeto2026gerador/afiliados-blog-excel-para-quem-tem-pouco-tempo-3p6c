@@ -2,7 +2,7 @@
 title: "Alternativas a Excel para Quem Tem Pouco Tempo vale a pena: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Excel para Quem Tem Pouco Tempo vale a pena: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-excel-para-quem-tem-pouco-tempo-vale-a-pena-opcoes-economicas-que.jpg"
+heroImage: "https://images.pexels.com/photos/30983197/pexels-photo-30983197.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alternativas ao excel"
   - "google sheets"

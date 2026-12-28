@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Excel para Quem Tem Pouco Tempo vale a pena Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Excel para Quem Tem Pouco Tempo vale a pena Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-28"
-heroImage: "/images/como-economizar-na-compra-de-excel-para-quem-tem-pouco-tempo-vale-a-pena-sem-abr.jpg"
+heroImage: "https://images.pexels.com/photos/29708250/pexels-photo-29708250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "economia na compra de excel"
   - "versões do microsoft office"

@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Excel para Quem Tem Pouco Tempo vale a pena para Quem Tem Pressa"
 description: "Manual Descomplicado de Excel para Quem Tem Pouco Tempo vale a pena para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-excel-para-quem-tem-pouco-tempo-vale-a-pena-para-quem-te.jpg"
+heroImage: "https://images.pexels.com/photos/19753473/pexels-photo-19753473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "aprendizado rápido"

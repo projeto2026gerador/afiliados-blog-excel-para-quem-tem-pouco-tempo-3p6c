@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Excel para Quem Tem Pouco Tempo vale a pena Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Excel para Quem Tem Pouco Tempo vale a pena Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-excel-para-quem-tem-pouco-tempo-vale-a-pena-bom-e-barato-e.jpg"
+heroImage: "https://images.pexels.com/photos/6801869/pexels-photo-6801869.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel"
   - "versão economica"

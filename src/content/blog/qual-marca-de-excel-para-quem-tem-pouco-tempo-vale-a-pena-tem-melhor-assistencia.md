@@ -2,7 +2,7 @@
 title: "Qual Marca de Excel para Quem Tem Pouco Tempo vale a pena Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Excel para Quem Tem Pouco Tempo vale a pena Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-excel-para-quem-tem-pouco-tempo-vale-a-pena-tem-melhor-assistencia.jpg"
+heroImage: "https://images.pexels.com/photos/21630871/pexels-photo-21630871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "microsoft office 365"

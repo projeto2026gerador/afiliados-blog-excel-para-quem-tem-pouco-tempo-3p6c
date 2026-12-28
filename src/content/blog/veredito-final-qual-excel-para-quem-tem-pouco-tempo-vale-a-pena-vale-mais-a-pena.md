@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Excel para Quem Tem Pouco Tempo vale a pena Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Excel para Quem Tem Pouco Tempo vale a pena Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-28"
-heroImage: "/images/veredito-final-qual-excel-para-quem-tem-pouco-tempo-vale-a-pena-vale-mais-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/5412436/pexels-photo-5412436.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel"
   - "Google Sheets"

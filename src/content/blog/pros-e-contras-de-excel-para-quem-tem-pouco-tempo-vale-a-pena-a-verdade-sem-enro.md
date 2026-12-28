@@ -2,7 +2,7 @@
 title: "Prós e Contras de Excel para Quem Tem Pouco Tempo vale a pena: A Verdade Sem Enrolação"
 description: "Prós e Contras de Excel para Quem Tem Pouco Tempo vale a pena: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-excel-para-quem-tem-pouco-tempo-vale-a-pena-a-verdade-sem-enro.jpg"
+heroImage: "https://images.pexels.com/photos/7877759/pexels-photo-7877759.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "microsoft office"

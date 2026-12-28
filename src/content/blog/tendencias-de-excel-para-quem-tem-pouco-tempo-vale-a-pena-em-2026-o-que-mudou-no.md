@@ -2,7 +2,7 @@
 title: "Tendências de Excel para Quem Tem Pouco Tempo vale a pena em 2026: O Que Mudou nos Novos Modelos"
 description: "Descubra as últimas tendências do Excel para profissionais ocupados em 2026 e saiba como otimizar seu tempo com ferramentas inovadoras."
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-excel-para-quem-tem-pouco-tempo-vale-a-pena-em-2026-o-que-mudou-no.jpg"
+heroImage: "https://images.pexels.com/photos/32417524/pexels-photo-32417524.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "MicrosoftExcel"
   - "Excel2026"

@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Excel para Quem Tem Pouco Tempo vale a pena: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Excel para Quem Tem Pouco Tempo vale a pena: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-excel-para-quem-tem-pouco-tempo-vale-a-pena-onde-realmente-.jpg"
+heroImage: "https://images.pexels.com/photos/30754336/pexels-photo-30754336.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barato"
   - "premium"

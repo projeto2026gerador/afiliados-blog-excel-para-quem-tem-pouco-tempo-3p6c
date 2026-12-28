@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Excel para Quem Tem Pouco Tempo vale a pena: 3 Erros Que Quase Todo Mundo Comete"
 description: "Evite os três principais erros na hora de escolher um Excel para quem tem pouco tempo e garanta o melhor custo-benefício. Descubra agora!"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-excel-para-quem-tem-pouco-tempo-vale-a-pena-3-erros-que.jpg"
+heroImage: "https://images.pexels.com/photos/5842061/pexels-photo-5842061.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas"

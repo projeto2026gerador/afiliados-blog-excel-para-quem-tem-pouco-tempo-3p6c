@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Excel para Quem Tem Pouco Tempo vale a pena Sem Confusão"
 description: "Como Comparar Especificações de Excel para Quem Tem Pouco Tempo vale a pena Sem Confusão"
 pubDate: "2026-12-28"
-heroImage: "/images/como-comparar-especificacoes-de-excel-para-quem-tem-pouco-tempo-vale-a-pena-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/27349591/pexels-photo-27349591.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "microsoft office 365"

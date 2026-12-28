@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Excel para Quem Tem Pouco Tempo vale a pena"
 description: "Descubra os melhores aplicativos e ferramentas de Excel para quem tem pouco tempo. Veja o ranking atualizado com as opções que vão tornar sua produtividade muito mais eficiente."
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-excel-para-quem-tem-pouco-tempo-vale-a-pen.jpg"
+heroImage: "https://images.pexels.com/photos/5841845/pexels-photo-5841845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ranking"
   - "atualizado"

@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Excel para Quem Tem Pouco Tempo como escolher Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Excel para Quem Tem Pouco Tempo como escolher Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-excel-para-quem-tem-pouco-tempo-como-escolher-depoi.jpg"
+heroImage: "https://images.pexels.com/photos/8965126/pexels-photo-8965126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel"
   - "Google Sheets"

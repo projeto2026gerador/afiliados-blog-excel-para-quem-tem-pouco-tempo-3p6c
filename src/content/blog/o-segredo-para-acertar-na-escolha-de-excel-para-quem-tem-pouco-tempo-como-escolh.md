@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Excel para Quem Tem Pouco Tempo como escolher Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Excel para Quem Tem Pouco Tempo como escolher Sem Depender de Vendedor"
 pubDate: "2026-12-28"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-excel-para-quem-tem-pouco-tempo-como-escolh.jpg"
+heroImage: "https://images.pexels.com/photos/4711454/pexels-photo-4711454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilha"

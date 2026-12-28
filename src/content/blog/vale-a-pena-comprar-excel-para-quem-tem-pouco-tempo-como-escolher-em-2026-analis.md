@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Excel para Quem Tem Pouco Tempo como escolher em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Excel para Quem Tem Pouco Tempo como escolher em 2026? Análise Sincera"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-a-pena-comprar-excel-para-quem-tem-pouco-tempo-como-escolher-em-2026-analis.jpg"
+heroImage: "https://images.pexels.com/photos/28053206/pexels-photo-28053206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microsoft-excel"
   - "google-sheets"

@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Excel para Quem Tem Pouco Tempo como escolher por Muito Mais Tempo"
 description: "Descubra como otimizar o uso do Excel para economizar tempo e aumentar produtividade. Dicas práticas e estratégias eficazes que vão transformar sua rotina."
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-excel-para-quem-tem-pouco-tempo-como-escolher-por.jpg"
+heroImage: "https://images.pexels.com/photos/102152/pexels-photo-102152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Office"
   - "Excel"

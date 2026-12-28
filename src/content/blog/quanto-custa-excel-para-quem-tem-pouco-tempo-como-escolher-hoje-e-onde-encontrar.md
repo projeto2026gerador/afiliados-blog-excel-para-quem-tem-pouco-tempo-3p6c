@@ -2,7 +2,7 @@
 title: "Quanto Custa Excel para Quem Tem Pouco Tempo como escolher Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Excel para Quem Tem Pouco Tempo como escolher Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-excel-para-quem-tem-pouco-tempo-como-escolher-hoje-e-onde-encontrar.jpg"
+heroImage: "https://images.pexels.com/photos/6779226/pexels-photo-6779226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Office"
   - "Excel"

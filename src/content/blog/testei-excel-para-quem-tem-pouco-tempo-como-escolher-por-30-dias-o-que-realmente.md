@@ -2,7 +2,7 @@
 title: "Testei Excel para Quem Tem Pouco Tempo como escolher por 30 Dias: O Que Realmente Importa"
 description: "Testei Excel para Quem Tem Pouco Tempo como escolher por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-excel-para-quem-tem-pouco-tempo-como-escolher-por-30-dias-o-que-realmente.jpg"
+heroImage: "https://images.pexels.com/photos/29708277/pexels-photo-29708277.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "software"

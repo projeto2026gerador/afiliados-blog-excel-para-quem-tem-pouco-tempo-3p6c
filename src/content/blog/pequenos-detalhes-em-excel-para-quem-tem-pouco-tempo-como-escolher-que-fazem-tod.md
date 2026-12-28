@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Excel para Quem Tem Pouco Tempo como escolher Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Excel para Quem Tem Pouco Tempo como escolher Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-excel-para-quem-tem-pouco-tempo-como-escolher-que-fazem-tod.jpg"
+heroImage: "https://images.pexels.com/photos/29377241/pexels-photo-29377241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas"

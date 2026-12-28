@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 4 Opções de Excel para Quem Tem Pouco Tempo como escolher Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 4 Opções de Excel para Quem Tem Pouco Tempo como escolher Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-4-opcoes-de-excel-para-quem-tem-pouco-tempo-como-escolhe.jpg"
+heroImage: "https://images.pexels.com/photos/7735769/pexels-photo-7735769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "microsoft-office-365"

@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Excel para Quem Tem Pouco Tempo como escolher"
 description: "Descubra os principais erros que reduzem drasticamente o tempo de vida útil do Excel para usuários com rotinas apertadas. Aprenda a otimizar seu uso e aumentar sua eficiência."
 pubDate: "2026-12-28"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-excel-para-quem-tem-pouco-tempo-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/27720961/pexels-photo-27720961.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "MicrosoftExcel"
   - "otimizacao"

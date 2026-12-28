@@ -2,7 +2,7 @@
 title: "Manutenção de Excel para Quem Tem Pouco Tempo como escolher: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Excel para Quem Tem Pouco Tempo como escolher: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-excel-para-quem-tem-pouco-tempo-como-escolher-cuidados-simples-que.jpg"
+heroImage: "https://images.pexels.com/photos/39219777/pexels-photo-39219777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "manutenção de planilhas"

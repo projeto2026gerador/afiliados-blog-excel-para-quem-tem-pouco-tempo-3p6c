@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Excel para Quem Tem Pouco Tempo como escolher: O Que Ninguém Te Conta Antes da Compra"
 description: "Descubra o guia definitivo para escolher a melhor versão do Excel quando você tem pouco tempo. Saiba quais são os critérios de decisão mais importantes e evite erros comuns."
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-excel-para-quem-tem-pouco-tempo-como-escolher-o-que-ninguem-t.jpg"
+heroImage: "https://images.pexels.com/photos/6334401/pexels-photo-6334401.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "MicrosoftExcel"
   - "planilhasgratuitas"

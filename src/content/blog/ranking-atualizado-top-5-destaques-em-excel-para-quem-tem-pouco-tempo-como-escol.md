@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Excel para Quem Tem Pouco Tempo como escolher"
 description: "Ranking Atualizado: Top 5 Destaques em Excel para Quem Tem Pouco Tempo como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-excel-para-quem-tem-pouco-tempo-como-escol.jpg"
+heroImage: "https://images.pexels.com/photos/5915234/pexels-photo-5915234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel"
   - "Ferramentas de Excel"

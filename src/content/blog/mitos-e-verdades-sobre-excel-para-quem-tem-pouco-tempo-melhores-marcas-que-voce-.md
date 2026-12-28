@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo melhores marcas que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo melhores marcas que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-excel-para-quem-tem-pouco-tempo-melhores-marcas-que-voce-.jpg"
+heroImage: "https://images.pexels.com/photos/22064490/pexels-photo-22064490.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel 365"
   - "Google Sheets"

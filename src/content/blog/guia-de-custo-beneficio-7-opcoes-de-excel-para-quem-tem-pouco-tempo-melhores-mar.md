@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 7 Opções de Excel para Quem Tem Pouco Tempo melhores marcas Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 7 Opções de Excel para Quem Tem Pouco Tempo melhores marcas Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-7-opcoes-de-excel-para-quem-tem-pouco-tempo-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/19809363/pexels-photo-19809363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel eficiente"
   - "planilhas online"

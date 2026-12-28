@@ -2,7 +2,7 @@
 title: "Os 8 Melhores Modelos de Excel para Quem Tem Pouco Tempo melhores marcas com Ótimo Custo-Benefício"
 description: "Os 8 Melhores Modelos de Excel para Quem Tem Pouco Tempo melhores marcas com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-8-melhores-modelos-de-excel-para-quem-tem-pouco-tempo-melhores-marcas-com-oti.jpg"
+heroImage: "https://images.pexels.com/photos/102152/pexels-photo-102152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel"
   - "Office 365"

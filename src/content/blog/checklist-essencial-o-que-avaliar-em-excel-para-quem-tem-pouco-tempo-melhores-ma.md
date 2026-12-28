@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Excel para Quem Tem Pouco Tempo melhores marcas Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Excel para Quem Tem Pouco Tempo melhores marcas Antes de Fechar Pedido"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-excel-para-quem-tem-pouco-tempo-melhores-ma.jpg"
+heroImage: "https://images.pexels.com/photos/35719566/pexels-photo-35719566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Microsoft 365"

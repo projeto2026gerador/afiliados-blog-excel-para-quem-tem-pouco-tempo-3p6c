@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Excel para Quem Tem Pouco Tempo melhores marcas Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Excel para Quem Tem Pouco Tempo melhores marcas Comum de um Profissional"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-excel-para-quem-tem-pouco-tempo-melhores-m.jpg"
+heroImage: "https://images.pexels.com/photos/8353816/pexels-photo-8353816.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel profissional"
   - "Microsoft Office"

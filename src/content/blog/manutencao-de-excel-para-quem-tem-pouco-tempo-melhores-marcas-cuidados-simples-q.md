@@ -2,7 +2,7 @@
 title: "Manutenção de Excel para Quem Tem Pouco Tempo melhores marcas: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Excel para Quem Tem Pouco Tempo melhores marcas: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-excel-para-quem-tem-pouco-tempo-melhores-marcas-cuidados-simples-q.jpg"
+heroImage: "https://images.pexels.com/photos/16385070/pexels-photo-16385070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "manutenção do excel"

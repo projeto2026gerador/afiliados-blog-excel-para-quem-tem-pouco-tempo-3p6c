@@ -2,7 +2,7 @@
 title: "Qual Marca de Excel para Quem Tem Pouco Tempo melhores marcas Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Excel para Quem Tem Pouco Tempo melhores marcas Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-excel-para-quem-tem-pouco-tempo-melhores-marcas-tem-melhor-assiste.jpg"
+heroImage: "https://images.pexels.com/photos/29107663/pexels-photo-29107663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "software de planilha"

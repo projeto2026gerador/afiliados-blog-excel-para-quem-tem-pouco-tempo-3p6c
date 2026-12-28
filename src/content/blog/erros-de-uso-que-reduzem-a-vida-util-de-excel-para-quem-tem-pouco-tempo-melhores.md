@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Excel para Quem Tem Pouco Tempo melhores marcas"
 description: "Erros de Uso que Reduzem a Vida Útil de Excel para Quem Tem Pouco Tempo melhores marcas"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-excel-para-quem-tem-pouco-tempo-melhores.jpg"
+heroImage: "https://images.pexels.com/photos/5621971/pexels-photo-5621971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "dicas de uso"

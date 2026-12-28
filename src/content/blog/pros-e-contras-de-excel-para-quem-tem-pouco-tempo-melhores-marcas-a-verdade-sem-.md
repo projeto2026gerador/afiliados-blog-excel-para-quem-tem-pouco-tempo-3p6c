@@ -2,7 +2,7 @@
 title: "Prós e Contras de Excel para Quem Tem Pouco Tempo melhores marcas: A Verdade Sem Enrolação"
 description: "Prós e Contras de Excel para Quem Tem Pouco Tempo melhores marcas: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-excel-para-quem-tem-pouco-tempo-melhores-marcas-a-verdade-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/6779339/pexels-photo-6779339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Google Sheets"

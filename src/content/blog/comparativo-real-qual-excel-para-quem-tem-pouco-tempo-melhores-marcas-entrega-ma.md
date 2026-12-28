@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Excel para Quem Tem Pouco Tempo melhores marcas Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Excel para Quem Tem Pouco Tempo melhores marcas Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-excel-para-quem-tem-pouco-tempo-melhores-marcas-entrega-ma.jpg"
+heroImage: "https://images.pexels.com/photos/38789029/pexels-photo-38789029.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "real"

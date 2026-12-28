@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-excel-para-quem-tem-pouco-tempo-que-voce-precisa-saber.jpg"
+heroImage: "https://images.pexels.com/photos/1059382/pexels-photo-1059382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "planilhas eletrônicas"

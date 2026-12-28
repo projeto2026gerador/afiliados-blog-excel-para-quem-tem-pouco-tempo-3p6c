@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 12 Destaques em Excel para Quem Tem Pouco Tempo"
 description: "Ranking Atualizado: Top 12 Destaques em Excel para Quem Tem Pouco Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-12-destaques-em-excel-para-quem-tem-pouco-tempo.jpg"
+heroImage: "https://images.pexels.com/photos/19316513/pexels-photo-19316513.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ranking"
   - "atualizado"

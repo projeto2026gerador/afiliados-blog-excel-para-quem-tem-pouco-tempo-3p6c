@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Excel para Quem Tem Pouco Tempo Sem Depender de Vendedor"
 description: "Descubra os segredos para escolher o melhor Excel sem depender de vendedores e economizando tempo. Saiba tudo sobre as versões gratuitas, pagas e como optar pelo que é realmente necessário."
 pubDate: "2026-12-28"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-excel-para-quem-tem-pouco-tempo-sem-depende.jpg"
+heroImage: "https://images.pexels.com/photos/4173201/pexels-photo-4173201.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microsoft excel"
   - "versão gratuita do excel"

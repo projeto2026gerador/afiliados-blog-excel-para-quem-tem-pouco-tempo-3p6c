@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Excel para Quem Tem Pouco Tempo Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Excel para Quem Tem Pouco Tempo Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-excel-para-quem-tem-pouco-tempo-bom-e-barato-existe.jpg"
+heroImage: "https://images.pexels.com/photos/10248664/pexels-photo-10248664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "libreoffice calc"

@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 5 Opções de Excel para Quem Tem Pouco Tempo Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 5 Opções de Excel para Quem Tem Pouco Tempo Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-5-opcoes-de-excel-para-quem-tem-pouco-tempo-que-valem-ca.jpg"
+heroImage: "https://images.pexels.com/photos/15147096/pexels-photo-15147096.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel alternativas"
   - "software planilha"

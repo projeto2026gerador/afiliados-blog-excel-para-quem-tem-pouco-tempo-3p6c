@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Excel para Quem Tem Pouco Tempo: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Excel para Quem Tem Pouco Tempo: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-excel-para-quem-tem-pouco-tempo-o-que-ninguem-te-conta-antes-.jpg"
+heroImage: "https://images.pexels.com/photos/5842061/pexels-photo-5842061.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "kutools-for-excel"

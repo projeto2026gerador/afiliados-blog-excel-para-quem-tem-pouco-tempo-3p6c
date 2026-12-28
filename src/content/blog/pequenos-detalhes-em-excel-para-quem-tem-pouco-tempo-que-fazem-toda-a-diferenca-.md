@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Excel para Quem Tem Pouco Tempo Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Excel para Quem Tem Pouco Tempo Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-excel-para-quem-tem-pouco-tempo-que-fazem-toda-a-diferenca-.jpg"
+heroImage: "https://images.pexels.com/photos/32508435/pexels-photo-32508435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microsoft-excel"
   - "otimização-de-tempo"

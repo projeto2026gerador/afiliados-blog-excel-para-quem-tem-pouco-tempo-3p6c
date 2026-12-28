@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Excel para Quem Tem Pouco Tempo Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Excel para Quem Tem Pouco Tempo Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-excel-para-quem-tem-pouco-tempo-respondidas-por-espec.jpg"
+heroImage: "https://images.pexels.com/photos/29708250/pexels-photo-29708250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas"

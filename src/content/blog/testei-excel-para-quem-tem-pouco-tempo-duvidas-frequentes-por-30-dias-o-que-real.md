@@ -2,7 +2,7 @@
 title: "Testei Excel para Quem Tem Pouco Tempo dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 description: "Testei Excel para Quem Tem Pouco Tempo dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-por-30-dias-o-que-real.jpg"
+heroImage: "https://images.pexels.com/photos/5428830/pexels-photo-5428830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Microsoft Office"

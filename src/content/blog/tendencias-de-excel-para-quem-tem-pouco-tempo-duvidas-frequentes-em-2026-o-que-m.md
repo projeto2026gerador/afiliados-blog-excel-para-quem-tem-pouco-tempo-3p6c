@@ -2,7 +2,7 @@
 title: "Tendências de Excel para Quem Tem Pouco Tempo dúvidas frequentes em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Excel para Quem Tem Pouco Tempo dúvidas frequentes em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-em-2026-o-que-m.jpg"
+heroImage: "https://images.pexels.com/photos/39219776/pexels-photo-39219776.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel 2026"
   - "tendências excel"

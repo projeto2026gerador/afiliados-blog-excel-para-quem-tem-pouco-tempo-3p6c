@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Excel para Quem Tem Pouco Tempo dúvidas frequentes"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Excel para Quem Tem Pouco Tempo dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-excel-para-quem-tem-pouco-tempo-duvidas-.jpg"
+heroImage: "https://images.pexels.com/photos/6936407/pexels-photo-6936407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilha eletrônica"

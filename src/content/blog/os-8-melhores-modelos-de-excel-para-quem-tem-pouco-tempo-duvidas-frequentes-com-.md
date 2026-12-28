@@ -2,7 +2,7 @@
 title: "Os 8 Melhores Modelos de Excel para Quem Tem Pouco Tempo dúvidas frequentes com Ótimo Custo-Benefício"
 description: "Os 8 Melhores Modelos de Excel para Quem Tem Pouco Tempo dúvidas frequentes com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-8-melhores-modelos-de-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-com-.jpg"
+heroImage: "https://images.pexels.com/photos/7735769/pexels-photo-7735769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel modelos"
   - "planilha personalizada"

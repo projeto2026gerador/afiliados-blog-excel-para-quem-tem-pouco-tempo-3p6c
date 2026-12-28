@@ -2,7 +2,7 @@
 title: "9 Recursos Indispensáveis que Todo Bom Excel para Quem Tem Pouco Tempo dúvidas frequentes Precisa Ter"
 description: "9 Recursos Indispensáveis que Todo Bom Excel para Quem Tem Pouco Tempo dúvidas frequentes Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/9-recursos-indispensaveis-que-todo-bom-excel-para-quem-tem-pouco-tempo-duvidas-f.jpg"
+heroImage: "https://images.pexels.com/photos/20801620/pexels-photo-20801620.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "recursos do excel"

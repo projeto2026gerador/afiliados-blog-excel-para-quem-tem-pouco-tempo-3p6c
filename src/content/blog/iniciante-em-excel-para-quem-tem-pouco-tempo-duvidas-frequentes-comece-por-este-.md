@@ -2,7 +2,7 @@
 title: "Iniciante em Excel para Quem Tem Pouco Tempo dúvidas frequentes? Comece por Este Roteiro Simples"
 description: "Descubra como dominar o Excel rapidamente com nosso guia prático e detalhado. Aprenda a resolver problemas comuns de iniciantes sem perder tempo."
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-comece-por-este-.jpg"
+heroImage: "https://images.pexels.com/photos/29708250/pexels-photo-29708250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "iniciante em excel"
   - "roteiro simples para iniciantes no excel"

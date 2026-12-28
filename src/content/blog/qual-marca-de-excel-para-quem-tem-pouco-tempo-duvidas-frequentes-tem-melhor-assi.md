@@ -2,7 +2,7 @@
 title: "Qual Marca de Excel para Quem Tem Pouco Tempo dúvidas frequentes Tem Melhor Assistência e Garantia?"
 description: "Escolha a melhor marca de excel para quem tem pouco tempo e precisa de assistência confiável. Descubra os prós e contras das principais marcas e evite erros comuns na compra."
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-tem-melhor-assi.jpg"
+heroImage: "https://images.pexels.com/photos/34639577/pexels-photo-34639577.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Manicure"

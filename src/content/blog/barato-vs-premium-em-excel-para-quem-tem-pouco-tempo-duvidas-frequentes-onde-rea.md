@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Excel para Quem Tem Pouco Tempo dúvidas frequentes: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Excel para Quem Tem Pouco Tempo dúvidas frequentes: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-onde-rea.jpg"
+heroImage: "https://images.pexels.com/photos/7111574/pexels-photo-7111574.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel"
   - "versão premium do Excel"

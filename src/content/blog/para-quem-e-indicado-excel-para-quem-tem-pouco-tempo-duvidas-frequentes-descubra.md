@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Excel para Quem Tem Pouco Tempo dúvidas frequentes? Descubra se Serve para Você"
 description: "Descubra se o Excel para quem tem pouco tempo é a ferramenta certa para você. Entenda os benefícios e limitações antes de fazer sua escolha."
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-descubra.jpg"
+heroImage: "https://images.pexels.com/photos/6936407/pexels-photo-6936407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel para quem tem pouco tempo"
   - "planilhas rápidas"

@@ -2,7 +2,7 @@
 title: "Alternativas a Excel para Quem Tem Pouco Tempo dúvidas frequentes: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Excel para Quem Tem Pouco Tempo dúvidas frequentes: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-excel-para-quem-tem-pouco-tempo-duvidas-frequentes-opcoes-economi.jpg"
+heroImage: "https://images.pexels.com/photos/30983197/pexels-photo-30983197.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas online"

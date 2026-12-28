@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Excel para Quem Tem Pouco Tempo guia de compra Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Excel para Quem Tem Pouco Tempo guia de compra Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-excel-para-quem-tem-pouco-tempo-guia-de-compra-depo.jpg"
+heroImage: "https://images.pexels.com/photos/19809363/pexels-photo-19809363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel-alternatives"
   - "google-sheets"

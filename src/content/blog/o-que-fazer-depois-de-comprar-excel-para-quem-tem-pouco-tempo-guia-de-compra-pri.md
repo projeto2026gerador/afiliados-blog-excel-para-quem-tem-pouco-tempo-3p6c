@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Excel para Quem Tem Pouco Tempo guia de compra: Primeiros Ajustes"
 description: "Saiba exatamente o que fazer depois de comprar Excel para pessoas ocupadas. Descubra dicas essenciais e ajustes iniciais neste guia completo."
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-excel-para-quem-tem-pouco-tempo-guia-de-compra-pri.jpg"
+heroImage: "https://images.pexels.com/photos/8970688/pexels-photo-8970688.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microsoft-excel"
   - "planilhas-avancadas"

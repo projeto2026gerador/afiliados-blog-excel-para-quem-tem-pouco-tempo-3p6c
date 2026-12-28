@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Excel para Quem Tem Pouco Tempo guia de compra em 2026?"
 description: "Vale Esperar Promoção para Comprar Excel para Quem Tem Pouco Tempo guia de compra em 2026?"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-excel-para-quem-tem-pouco-tempo-guia-de-compr.jpg"
+heroImage: "https://images.pexels.com/photos/4711454/pexels-photo-4711454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Microsoft Office"

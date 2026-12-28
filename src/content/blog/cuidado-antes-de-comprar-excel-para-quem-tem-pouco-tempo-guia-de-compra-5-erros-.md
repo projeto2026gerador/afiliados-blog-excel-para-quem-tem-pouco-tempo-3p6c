@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Excel para Quem Tem Pouco Tempo guia de compra: 5 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Excel para Quem Tem Pouco Tempo guia de compra: 5 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-excel-para-quem-tem-pouco-tempo-guia-de-compra-5-erros-.jpg"
+heroImage: "https://images.pexels.com/photos/102152/pexels-photo-102152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "microsoft office"

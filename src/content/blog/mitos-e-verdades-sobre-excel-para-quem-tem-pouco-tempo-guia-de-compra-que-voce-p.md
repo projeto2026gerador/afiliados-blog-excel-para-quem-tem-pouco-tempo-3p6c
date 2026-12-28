@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo guia de compra que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo guia de compra que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-excel-para-quem-tem-pouco-tempo-guia-de-compra-que-voce-p.jpg"
+heroImage: "https://images.pexels.com/photos/30744653/pexels-photo-30744653.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas"

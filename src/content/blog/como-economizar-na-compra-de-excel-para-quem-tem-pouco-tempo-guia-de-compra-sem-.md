@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Excel para Quem Tem Pouco Tempo guia de compra Sem Abrir Mão da Qualidade"
 description: "Descubra como economizar na compra do Excel sem abrir mão da qualidade e funcionalidade necessárias. Guia completo com dicas essenciais para quem tem pouco tempo."
 pubDate: "2026-12-28"
-heroImage: "/images/como-economizar-na-compra-de-excel-para-quem-tem-pouco-tempo-guia-de-compra-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/11242729/pexels-photo-11242729.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "economizar na compra"
   - "microsoft excel"

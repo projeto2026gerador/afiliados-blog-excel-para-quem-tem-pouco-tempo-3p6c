@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Excel para Quem Tem Pouco Tempo guia de compra? Descubra se Serve para Você"
 description: "Para Quem É Indicado Excel para Quem Tem Pouco Tempo guia de compra? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-excel-para-quem-tem-pouco-tempo-guia-de-compra-descubra-se-.jpg"
+heroImage: "https://images.pexels.com/photos/28219397/pexels-photo-28219397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "cursos online"

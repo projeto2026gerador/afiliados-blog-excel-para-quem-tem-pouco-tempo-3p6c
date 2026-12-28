@@ -2,7 +2,7 @@
 title: "Testei Excel para Quem Tem Pouco Tempo guia de compra por 30 Dias: O Que Realmente Importa"
 description: "Testei Excel para Quem Tem Pouco Tempo guia de compra por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-excel-para-quem-tem-pouco-tempo-guia-de-compra-por-30-dias-o-que-realment.jpg"
+heroImage: "https://images.pexels.com/photos/40895151/pexels-photo-40895151.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "produtividade"

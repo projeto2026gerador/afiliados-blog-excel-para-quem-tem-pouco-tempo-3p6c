@@ -2,7 +2,7 @@
 title: "Manutenção de Excel para Quem Tem Pouco Tempo guia de compra: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Excel para Quem Tem Pouco Tempo guia de compra: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-excel-para-quem-tem-pouco-tempo-guia-de-compra-cuidados-simples-qu.jpg"
+heroImage: "https://images.pexels.com/photos/39219776/pexels-photo-39219776.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "manutenção"

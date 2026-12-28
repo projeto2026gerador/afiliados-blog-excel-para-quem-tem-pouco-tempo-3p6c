@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo erros comuns que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo erros comuns que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-excel-para-quem-tem-pouco-tempo-erros-comuns-que-voce-pre.jpg"
+heroImage: "https://images.pexels.com/photos/9283595/pexels-photo-9283595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "MicrosoftExcel"
   - "cursosgratuitosexcel"

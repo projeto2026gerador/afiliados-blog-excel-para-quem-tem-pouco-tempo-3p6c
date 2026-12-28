@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Excel para Quem Tem Pouco Tempo erros comuns Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Excel para Quem Tem Pouco Tempo erros comuns Sem Depender de Vendedor"
 pubDate: "2026-12-28"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-excel-para-quem-tem-pouco-tempo-erros-comun.jpg"
+heroImage: "https://images.pexels.com/photos/4975666/pexels-photo-4975666.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Microsoft 365"

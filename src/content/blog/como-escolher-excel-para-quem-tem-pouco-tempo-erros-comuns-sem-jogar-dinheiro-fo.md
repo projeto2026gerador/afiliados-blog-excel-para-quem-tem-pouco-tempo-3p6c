@@ -2,7 +2,7 @@
 title: "Como Escolher Excel para Quem Tem Pouco Tempo erros comuns Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Excel para Quem Tem Pouco Tempo erros comuns Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-excel-para-quem-tem-pouco-tempo-erros-comuns-sem-jogar-dinheiro-fo.jpg"
+heroImage: "https://images.pexels.com/photos/27176408/pexels-photo-27176408.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Office 365"
   - "planilhas eletrônicas"

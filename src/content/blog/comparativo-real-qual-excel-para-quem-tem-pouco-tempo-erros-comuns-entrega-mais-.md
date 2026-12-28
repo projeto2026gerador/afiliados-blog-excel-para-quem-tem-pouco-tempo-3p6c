@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Excel para Quem Tem Pouco Tempo erros comuns Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Excel para Quem Tem Pouco Tempo erros comuns Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-excel-para-quem-tem-pouco-tempo-erros-comuns-entrega-mais-.jpg"
+heroImage: "https://images.pexels.com/photos/35638638/pexels-photo-35638638.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "alternativas ao excel"

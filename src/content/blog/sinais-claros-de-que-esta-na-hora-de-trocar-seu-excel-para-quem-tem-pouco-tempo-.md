@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Excel para Quem Tem Pouco Tempo erros comuns"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Excel para Quem Tem Pouco Tempo erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-excel-para-quem-tem-pouco-tempo-.jpg"
+heroImage: "https://images.pexels.com/photos/13572935/pexels-photo-13572935.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas"

@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Excel para Quem Tem Pouco Tempo erros comuns"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Excel para Quem Tem Pouco Tempo erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-excel-para-quem-tem-pouco-tempo-err.jpg"
+heroImage: "https://images.pexels.com/photos/28921810/pexels-photo-28921810.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "produtividade"

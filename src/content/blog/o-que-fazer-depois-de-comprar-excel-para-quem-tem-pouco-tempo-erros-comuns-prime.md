@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Excel para Quem Tem Pouco Tempo erros comuns: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Excel para Quem Tem Pouco Tempo erros comuns: Primeiros Ajustes"
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-excel-para-quem-tem-pouco-tempo-erros-comuns-prime.jpg"
+heroImage: "https://images.pexels.com/photos/12105083/pexels-photo-12105083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "MicrosoftExcel"
   - "primeirosajustes"

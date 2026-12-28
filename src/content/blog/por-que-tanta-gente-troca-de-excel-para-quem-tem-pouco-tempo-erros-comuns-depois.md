@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Excel para Quem Tem Pouco Tempo erros comuns Depois de Poucos Meses?"
 description: "Descubra por que muitos profissionais optam por alternativas ao Excel após algumas semanas ou meses de uso e como evitar erros comuns."
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-excel-para-quem-tem-pouco-tempo-erros-comuns-depois.jpg"
+heroImage: "https://images.pexels.com/photos/5621971/pexels-photo-5621971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "google sheets"

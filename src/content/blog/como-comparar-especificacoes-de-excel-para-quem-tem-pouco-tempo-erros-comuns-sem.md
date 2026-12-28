@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Excel para Quem Tem Pouco Tempo erros comuns Sem Confusão"
 description: "Como Comparar Especificações de Excel para Quem Tem Pouco Tempo erros comuns Sem Confusão"
 pubDate: "2026-12-28"
-heroImage: "/images/como-comparar-especificacoes-de-excel-para-quem-tem-pouco-tempo-erros-comuns-sem.jpg"
+heroImage: "https://images.pexels.com/photos/7735769/pexels-photo-7735769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel comparativo"
   - "especificações excel online"

@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Excel para Quem Tem Pouco Tempo erros comuns por Muito Mais Tempo"
 description: "Aprenda dicas práticas para otimizar seu uso do Excel quando tem pouco tempo. Evite erros comuns e aumente sua produtividade."
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-excel-para-quem-tem-pouco-tempo-erros-comuns-por-.jpg"
+heroImage: "https://images.pexels.com/photos/5230655/pexels-photo-5230655.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel dicas"
   - "tempo no trabalho"

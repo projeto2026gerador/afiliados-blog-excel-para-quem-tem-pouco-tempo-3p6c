@@ -2,7 +2,7 @@
 title: "Iniciante em Excel para Quem Tem Pouco Tempo erros comuns? Comece por Este Roteiro Simples"
 description: "Iniciante em Excel para Quem Tem Pouco Tempo erros comuns? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-excel-para-quem-tem-pouco-tempo-erros-comuns-comece-por-este-roteir.jpg"
+heroImage: "https://images.pexels.com/photos/32369267/pexels-photo-32369267.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas"

@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Excel para Quem Tem Pouco Tempo comparativos em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Excel para Quem Tem Pouco Tempo comparativos em 2026? Análise Sincera"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-a-pena-comprar-excel-para-quem-tem-pouco-tempo-comparativos-em-2026-analise.jpg"
+heroImage: "https://images.pexels.com/photos/29509501/pexels-photo-29509501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel máquina-lavar"
   - "economia-tempo"

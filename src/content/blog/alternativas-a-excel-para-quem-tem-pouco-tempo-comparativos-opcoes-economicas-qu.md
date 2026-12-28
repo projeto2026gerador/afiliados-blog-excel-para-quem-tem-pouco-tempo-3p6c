@@ -2,7 +2,7 @@
 title: "Alternativas a Excel para Quem Tem Pouco Tempo comparativos: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Excel para Quem Tem Pouco Tempo comparativos: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-excel-para-quem-tem-pouco-tempo-comparativos-opcoes-economicas-qu.jpg"
+heroImage: "https://images.pexels.com/photos/12932891/pexels-photo-12932891.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Google Sheets"
   - "Zoho Sheets"

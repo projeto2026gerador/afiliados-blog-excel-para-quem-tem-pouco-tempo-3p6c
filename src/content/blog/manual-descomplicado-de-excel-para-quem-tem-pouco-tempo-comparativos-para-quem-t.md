@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Excel para Quem Tem Pouco Tempo comparativos para Quem Tem Pressa"
 description: "Descubra o Manual Descomplicado de Excel para quem tem pouco tempo e precisa ser produtivo rapidamente. Vamos explorar as melhores práticas, dicas e truques que vão te poupar tempo na planilha."
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-excel-para-quem-tem-pouco-tempo-comparativos-para-quem-t.jpg"
+heroImage: "https://images.pexels.com/photos/7948063/pexels-photo-7948063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "google-sheets"

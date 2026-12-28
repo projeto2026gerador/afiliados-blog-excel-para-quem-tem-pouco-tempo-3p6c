@@ -2,7 +2,7 @@
 title: "Os 7 Melhores Modelos de Excel para Quem Tem Pouco Tempo comparativos com Ótimo Custo-Benefício"
 description: "Os 7 Melhores Modelos de Excel para Quem Tem Pouco Tempo comparativos com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-7-melhores-modelos-de-excel-para-quem-tem-pouco-tempo-comparativos-com-otimo-.jpg"
+heroImage: "https://images.pexels.com/photos/34639577/pexels-photo-34639577.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel modelos"
   - "planilha gerenciamento diário"

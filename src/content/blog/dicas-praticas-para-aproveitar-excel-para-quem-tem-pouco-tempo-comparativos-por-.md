@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Excel para Quem Tem Pouco Tempo comparativos por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Excel para Quem Tem Pouco Tempo comparativos por Muito Mais Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-excel-para-quem-tem-pouco-tempo-comparativos-por-.jpg"
+heroImage: "https://images.pexels.com/photos/5593715/pexels-photo-5593715.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "dicas-práticas-excel"

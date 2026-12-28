@@ -2,7 +2,7 @@
 title: "Iniciante em Excel para Quem Tem Pouco Tempo comparativos? Comece por Este Roteiro Simples"
 description: "Iniciante em Excel para Quem Tem Pouco Tempo comparativos? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-excel-para-quem-tem-pouco-tempo-comparativos-comece-por-este-roteir.jpg"
+heroImage: "https://images.pexels.com/photos/19879393/pexels-photo-19879393.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "iniciante-em-excel"
   - "aprender-excel-rapido"

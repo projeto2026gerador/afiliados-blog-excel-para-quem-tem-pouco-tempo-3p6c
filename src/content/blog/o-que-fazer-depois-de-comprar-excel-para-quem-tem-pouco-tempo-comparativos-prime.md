@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Excel para Quem Tem Pouco Tempo comparativos: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Excel para Quem Tem Pouco Tempo comparativos: Primeiros Ajustes"
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-excel-para-quem-tem-pouco-tempo-comparativos-prime.jpg"
+heroImage: "https://images.pexels.com/photos/7948060/pexels-photo-7948060.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "microsoft office 365"

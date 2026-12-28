@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 6 Opções de Excel para Quem Tem Pouco Tempo comparativos Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 6 Opções de Excel para Quem Tem Pouco Tempo comparativos Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-6-opcoes-de-excel-para-quem-tem-pouco-tempo-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/3873853/pexels-photo-3873853.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Google Sheets"

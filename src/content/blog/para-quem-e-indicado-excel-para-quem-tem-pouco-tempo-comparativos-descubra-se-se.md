@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Excel para Quem Tem Pouco Tempo comparativos? Descubra se Serve para Você"
 description: "Para Quem É Indicado Excel para Quem Tem Pouco Tempo comparativos? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-excel-para-quem-tem-pouco-tempo-comparativos-descubra-se-se.jpg"
+heroImage: "https://images.pexels.com/photos/6709055/pexels-photo-6709055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "planilhas gratuitas"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Excel para Quem Tem Pouco Tempo comparativos: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Excel para Quem Tem Pouco Tempo comparativos: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-excel-para-quem-tem-pouco-tempo-comparativos-o-que-ninguem-te.jpg"
+heroImage: "https://images.pexels.com/photos/29708250/pexels-photo-29708250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "Microsoft Office 365"

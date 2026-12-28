@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Excel para Quem Tem Pouco Tempo comparativos Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Excel para Quem Tem Pouco Tempo comparativos Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-28"
-heroImage: "/images/como-economizar-na-compra-de-excel-para-quem-tem-pouco-tempo-comparativos-sem-ab.jpg"
+heroImage: "https://images.pexels.com/photos/12357532/pexels-photo-12357532.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "economizar"

@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Excel para Quem Tem Pouco Tempo comparativos Comum de um Profissional"
 description: "Descubra as diferenças entre um Excel básico e avançado para quem tem pouco tempo. Conheça os prós, contras e erros a evitar."
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-excel-para-quem-tem-pouco-tempo-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/19316513/pexels-photo-19316513.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microsoft excel"
   - "planilhas avançadas"

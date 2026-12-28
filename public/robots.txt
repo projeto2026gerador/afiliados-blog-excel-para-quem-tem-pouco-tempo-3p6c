@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afiliados-blog-excel-para-quem-tem-pouco-tempo-3p6c.pages.dev/sitemap-index.xml

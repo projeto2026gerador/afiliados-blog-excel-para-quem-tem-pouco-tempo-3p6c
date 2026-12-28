@@ -2,7 +2,7 @@
 title: "Iniciante em Excel para Quem Tem Pouco Tempo problemas e soluções? Comece por Este Roteiro Simples"
 description: "Iniciante em Excel para Quem Tem Pouco Tempo problemas e soluções? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-comece-por-est.jpg"
+heroImage: "https://images.pexels.com/photos/7550317/pexels-photo-7550317.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "iniciante no excel"

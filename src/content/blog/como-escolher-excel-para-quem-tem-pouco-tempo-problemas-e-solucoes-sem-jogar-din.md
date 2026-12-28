@@ -2,7 +2,7 @@
 title: "Como Escolher Excel para Quem Tem Pouco Tempo problemas e soluções Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Descubra como escolher o Excel mais adequado para quem tem pouco tempo e orçamento limitado. Dicas práticas e passo a passo para evitar erros comuns."
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-sem-jogar-din.jpg"
+heroImage: "https://images.pexels.com/photos/6958502/pexels-photo-6958502.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Excel"
   - "Office 365 Personal"

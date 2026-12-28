@@ -2,7 +2,7 @@
 title: "Qual Marca de Excel para Quem Tem Pouco Tempo problemas e soluções Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Excel para Quem Tem Pouco Tempo problemas e soluções Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-tem-melhor-as.jpg"
+heroImage: "https://images.pexels.com/photos/38369544/pexels-photo-38369544.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "ferramentas para construção"

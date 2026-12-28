@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Excel para Quem Tem Pouco Tempo problemas e soluções Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Excel para Quem Tem Pouco Tempo problemas e soluções Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-que-fa.jpg"
+heroImage: "https://images.pexels.com/photos/28982806/pexels-photo-28982806.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel dicas produtividade"
   - "truques excel"

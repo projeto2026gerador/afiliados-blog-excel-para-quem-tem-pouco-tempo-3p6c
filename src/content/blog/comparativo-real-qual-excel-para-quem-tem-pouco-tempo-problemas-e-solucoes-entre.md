@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Excel para Quem Tem Pouco Tempo problemas e soluções Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Excel para Quem Tem Pouco Tempo problemas e soluções Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-entre.jpg"
+heroImage: "https://images.pexels.com/photos/5412081/pexels-photo-5412081.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Google Sheets"
   - "Microsoft Excel Online"

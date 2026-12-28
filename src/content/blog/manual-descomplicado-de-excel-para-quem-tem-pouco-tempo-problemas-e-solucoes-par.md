@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Excel para Quem Tem Pouco Tempo problemas e soluções para Quem Tem Pressa"
 description: "Aprenda os segredos do Excel em pouco tempo com este manual descomplicado. Descubra dicas e truques para otimizar seu trabalho e alcançar resultados rápidos."
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-par.jpg"
+heroImage: "https://images.pexels.com/photos/17390731/pexels-photo-17390731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "aprendendo-excel-rápido"

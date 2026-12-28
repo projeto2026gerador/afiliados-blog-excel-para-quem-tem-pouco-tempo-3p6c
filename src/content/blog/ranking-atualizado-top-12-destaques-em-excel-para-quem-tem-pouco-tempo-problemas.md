@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 12 Destaques em Excel para Quem Tem Pouco Tempo problemas e soluções"
 description: "Ranking Atualizado: Top 12 Destaques em Excel para Quem Tem Pouco Tempo problemas e soluções"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-12-destaques-em-excel-para-quem-tem-pouco-tempo-problemas.jpg"
+heroImage: "https://images.pexels.com/photos/30965505/pexels-photo-30965505.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "ferramentas de produtividade"

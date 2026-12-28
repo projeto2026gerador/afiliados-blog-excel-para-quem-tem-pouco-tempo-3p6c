@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Excel para Quem Tem Pouco Tempo problemas e soluções Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Excel para Quem Tem Pouco Tempo problemas e soluções Nos Últimos Meses [2026]"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-que-mudou-em-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-nos-ultim.jpg"
+heroImage: "https://images.pexels.com/photos/16247539/pexels-photo-16247539.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel 2026"
   - "novidades do Excel"

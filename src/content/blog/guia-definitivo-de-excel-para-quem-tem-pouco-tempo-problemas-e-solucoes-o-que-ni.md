@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Excel para Quem Tem Pouco Tempo problemas e soluções: O Que Ninguém Te Conta Antes da Compra"
 description: "Descubra o guia definitivo para escolher o melhor software de Excel quando você tem pouco tempo e precisa resolver problemas urgentes."
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-o-que-ni.jpg"
+heroImage: "https://images.pexels.com/photos/9283595/pexels-photo-9283595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "software de gerenciamento de dados"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo problemas e soluções que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Excel para Quem Tem Pouco Tempo problemas e soluções que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-que-.jpg"
+heroImage: "https://images.pexels.com/photos/36247757/pexels-photo-36247757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "produtividade"

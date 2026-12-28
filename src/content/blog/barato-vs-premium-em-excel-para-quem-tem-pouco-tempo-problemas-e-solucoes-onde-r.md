@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Excel para Quem Tem Pouco Tempo problemas e soluções: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Excel para Quem Tem Pouco Tempo problemas e soluções: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-onde-r.jpg"
+heroImage: "https://images.pexels.com/photos/33785777/pexels-photo-33785777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "planilhas"

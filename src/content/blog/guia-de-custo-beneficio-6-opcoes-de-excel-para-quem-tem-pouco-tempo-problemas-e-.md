@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 6 Opções de Excel para Quem Tem Pouco Tempo problemas e soluções Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 6 Opções de Excel para Quem Tem Pouco Tempo problemas e soluções Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-6-opcoes-de-excel-para-quem-tem-pouco-tempo-problemas-e-.jpg"
+heroImage: "https://images.pexels.com/photos/8296983/pexels-photo-8296983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Office"
   - "planilhas"

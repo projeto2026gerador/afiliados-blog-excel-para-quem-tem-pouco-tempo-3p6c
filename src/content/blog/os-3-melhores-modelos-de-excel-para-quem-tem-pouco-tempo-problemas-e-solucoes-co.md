@@ -2,7 +2,7 @@
 title: "Os 3 Melhores Modelos de Excel para Quem Tem Pouco Tempo problemas e soluções com Ótimo Custo-Benefício"
 description: "Descubra os melhores modelos de Excel para pessoas ocupadas que buscam eficiência e custo-benefício. Leia nosso guia detalhado."
 pubDate: "2026-12-28"
-heroImage: "/images/os-3-melhores-modelos-de-excel-para-quem-tem-pouco-tempo-problemas-e-solucoes-co.jpg"
+heroImage: "https://images.pexels.com/photos/7735769/pexels-photo-7735769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel"
   - "treinamento em Excel"

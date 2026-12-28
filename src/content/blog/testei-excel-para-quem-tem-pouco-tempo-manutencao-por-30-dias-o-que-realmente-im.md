@@ -2,7 +2,7 @@
 title: "Testei Excel para Quem Tem Pouco Tempo manutenção por 30 Dias: O Que Realmente Importa"
 description: "Testei Excel para Quem Tem Pouco Tempo manutenção por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-excel-para-quem-tem-pouco-tempo-manutencao-por-30-dias-o-que-realmente-im.jpg"
+heroImage: "https://images.pexels.com/photos/29509505/pexels-photo-29509505.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cortador de grama"
   - "manutenção fácil"

@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Excel para Quem Tem Pouco Tempo manutenção na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Excel para Quem Tem Pouco Tempo manutenção na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-excel-para-quem-tem-pouco-tempo-manutencao-na-pratica-v.jpg"
+heroImage: "https://images.pexels.com/photos/32228055/pexels-photo-32228055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel simplificado"
   - "ferramenta eficiente"

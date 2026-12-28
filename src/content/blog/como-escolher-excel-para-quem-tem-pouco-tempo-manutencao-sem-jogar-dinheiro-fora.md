@@ -2,7 +2,7 @@
 title: "Como Escolher Excel para Quem Tem Pouco Tempo manutenção Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Excel para Quem Tem Pouco Tempo manutenção Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-excel-para-quem-tem-pouco-tempo-manutencao-sem-jogar-dinheiro-fora.jpg"
+heroImage: "https://images.pexels.com/photos/12929790/pexels-photo-12929790.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel gratuito"
   - "microsoft office"

@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Excel para Quem Tem Pouco Tempo manutenção Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Excel para Quem Tem Pouco Tempo manutenção Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-28"
-heroImage: "/images/como-economizar-na-compra-de-excel-para-quem-tem-pouco-tempo-manutencao-sem-abri.jpg"
+heroImage: "https://images.pexels.com/photos/732444/pexels-photo-732444.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Office"
   - "Excel"

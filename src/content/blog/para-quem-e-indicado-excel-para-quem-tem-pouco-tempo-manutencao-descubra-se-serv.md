@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Excel para Quem Tem Pouco Tempo manutenção? Descubra se Serve para Você"
 description: "Para Quem É Indicado Excel para Quem Tem Pouco Tempo manutenção? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-excel-para-quem-tem-pouco-tempo-manutencao-descubra-se-serv.jpg"
+heroImage: "https://images.pexels.com/photos/38709542/pexels-photo-38709542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "gerenciamento-de-tempo"

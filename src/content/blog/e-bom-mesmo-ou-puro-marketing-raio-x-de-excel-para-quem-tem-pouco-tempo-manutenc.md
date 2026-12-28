@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Excel para Quem Tem Pouco Tempo manutenção"
 description: "Descubra se o Excel para quem tem pouco tempo é realmente uma solução eficaz ou apenas mais um produto de marketing. Neste artigo, revelamos os prós e contras e te ajudamos a tomar a melhor decisão."
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-excel-para-quem-tem-pouco-tempo-manutenc.jpg"
+heroImage: "https://images.pexels.com/photos/32254663/pexels-photo-32254663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel simplificado"
   - "planilhas prontas"

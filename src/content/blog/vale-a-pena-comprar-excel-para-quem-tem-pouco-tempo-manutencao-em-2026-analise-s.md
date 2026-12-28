@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Excel para Quem Tem Pouco Tempo manutenção em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Excel para Quem Tem Pouco Tempo manutenção em 2026? Análise Sincera"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-a-pena-comprar-excel-para-quem-tem-pouco-tempo-manutencao-em-2026-analise-s.jpg"
+heroImage: "https://images.pexels.com/photos/29509534/pexels-photo-29509534.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Excel Avançado"
   - "tempo livre"

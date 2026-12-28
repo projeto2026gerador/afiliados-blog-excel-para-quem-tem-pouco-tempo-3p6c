@@ -2,7 +2,7 @@
 title: "Manutenção de Excel para Quem Tem Pouco Tempo manutenção: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Excel para Quem Tem Pouco Tempo manutenção: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-excel-para-quem-tem-pouco-tempo-manutencao-cuidados-simples-que-ev.jpg"
+heroImage: "https://images.pexels.com/photos/36712979/pexels-photo-36712979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutencao-de-excel"
   - "otimizacao-do-excel"

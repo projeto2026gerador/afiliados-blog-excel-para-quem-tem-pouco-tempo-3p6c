@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Excel para Quem Tem Pouco Tempo manutenção por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Excel para Quem Tem Pouco Tempo manutenção por Muito Mais Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-excel-para-quem-tem-pouco-tempo-manutencao-por-mu.jpg"
+heroImage: "https://images.pexels.com/photos/9283595/pexels-photo-9283595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Office"
   - "Excel"

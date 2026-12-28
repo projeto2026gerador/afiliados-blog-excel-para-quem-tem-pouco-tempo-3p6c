@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Excel para Quem Tem Pouco Tempo manutenção para Quem Tem Pressa"
 description: "Manual Descomplicado de Excel para Quem Tem Pouco Tempo manutenção para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-excel-para-quem-tem-pouco-tempo-manutencao-para-quem-tem.jpg"
+heroImage: "https://images.pexels.com/photos/23180649/pexels-photo-23180649.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microsoft Office"
   - "treinamento Excel rápido"

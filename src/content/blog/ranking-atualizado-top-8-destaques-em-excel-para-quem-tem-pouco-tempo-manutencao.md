@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 8 Destaques em Excel para Quem Tem Pouco Tempo manutenção"
 description: "Ranking Atualizado: Top 8 Destaques em Excel para Quem Tem Pouco Tempo manutenção"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-8-destaques-em-excel-para-quem-tem-pouco-tempo-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/5841845/pexels-photo-5841845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "automação"

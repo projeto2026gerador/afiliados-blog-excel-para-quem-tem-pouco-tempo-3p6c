@@ -2,7 +2,7 @@
 title: "Iniciante em Excel para Quem Tem Pouco Tempo manutenção? Comece por Este Roteiro Simples"
 description: "Iniciante em Excel para Quem Tem Pouco Tempo manutenção? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-excel-para-quem-tem-pouco-tempo-manutencao-comece-por-este-roteiro-.jpg"
+heroImage: "https://images.pexels.com/photos/29377241/pexels-photo-29377241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel iniciantes"
   - "aprendendo excel rápido"

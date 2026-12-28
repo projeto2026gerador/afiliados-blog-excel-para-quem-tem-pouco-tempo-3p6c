@@ -2,7 +2,7 @@
 title: "Prós e Contras de Excel para Quem Tem Pouco Tempo manutenção: A Verdade Sem Enrolação"
 description: "Prós e Contras de Excel para Quem Tem Pouco Tempo manutenção: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-excel-para-quem-tem-pouco-tempo-manutencao-a-verdade-sem-enrol.jpg"
+heroImage: "https://images.pexels.com/photos/36247757/pexels-photo-36247757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microsoft excel"
   - "google sheets"

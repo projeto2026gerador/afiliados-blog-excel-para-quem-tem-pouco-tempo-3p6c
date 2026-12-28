@@ -2,7 +2,7 @@
 title: "12 Recursos Indispensáveis que Todo Bom Excel para Quem Tem Pouco Tempo manutenção Precisa Ter"
 description: "12 Recursos Indispensáveis que Todo Bom Excel para Quem Tem Pouco Tempo manutenção Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/12-recursos-indispensaveis-que-todo-bom-excel-para-quem-tem-pouco-tempo-manutenc.jpg"
+heroImage: "https://images.pexels.com/photos/8078535/pexels-photo-8078535.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "excel"
   - "microsoft office"

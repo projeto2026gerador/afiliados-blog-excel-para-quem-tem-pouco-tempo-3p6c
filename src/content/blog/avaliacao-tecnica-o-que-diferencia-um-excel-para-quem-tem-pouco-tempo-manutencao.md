@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Excel para Quem Tem Pouco Tempo manutenção Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Excel para Quem Tem Pouco Tempo manutenção Comum de um Profissional"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-excel-para-quem-tem-pouco-tempo-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/41218230/pexels-photo-41218230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção automática para computadores"
   - "Bitdefender Total Security"
